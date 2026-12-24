@@ -1,0 +1,14 @@
+{
+    "folder": "/Users/mokshgautam/cyber test",
+    "created": "2026-12-02T15:35:43.920970",
+    "files": {
+        "student.txt": {
+            "hash": "29040199c264c33f74b7505b2d3c0a1613e05571a8000322bb3e9dba2f6f5c63",
+            "size": 98
+        },
+        "college.txt": {
+            "hash": "ee5d7ac42a6d2655ba32126bbb59925d5636862e4d80ffcb113805575dfecdb9",
+            "size": 57
+        }
+    }
+}
